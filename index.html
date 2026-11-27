@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kid Zone</title>
+<style>
+:root{--ink:#3b2f63;--line:#d8c9ff}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font-family:"Chalkboard SE","Marker Felt","Arial Rounded MT Bold",system-ui,sans-serif;text-align:center;background:linear-gradient(180deg,#b9e6ff 0%,#fff3cf 55%,#ffdcec 100%);background-attachment:fixed;min-height:100vh}
+.hero{padding:44px 16px 36px}
+.rb{font-size:72px;line-height:1}
+.logo{font-size:clamp(54px,11vw,104px);font-weight:900;letter-spacing:-1px;margin:4px 0 0;line-height:1.05;background:linear-gradient(90deg,#ff5fa2,#ff9a2e,#2dbd6e,#3f8cff,#8a5cf6);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ver{font-size:clamp(18px,3vw,30px);opacity:.75;margin:18px 0 0;line-height:1.35}
+.btns{display:flex;flex-direction:column;align-items:center;gap:18px;margin-top:34px}
+.pill{display:inline-block;min-width:260px;padding:14px 36px;border-radius:999px;color:#fff;font-weight:bold;font-size:21px;text-decoration:none;background:#8a5cf6;box-shadow:0 6px 0 rgba(0,0,0,.2);transition:transform .1s,box-shadow .1s}
+.pill:hover{transform:translateY(-2px)}
+.pill:active{transform:translateY(4px);box-shadow:0 2px 0 rgba(0,0,0,.2)}
+.pill.g{background:#2dbd6e}.pill.b{background:#3f8cff}.pill.o{background:#ff9a2e}
+.gh{display:block;margin:30px auto 0;width:42px;height:42px;fill:var(--ink);opacity:.55}.gh:hover{opacity:1}
+.sec{padding:20px 16px 56px}
+.in{max-width:1000px;margin:0 auto;display:flex;gap:40px;align-items:center;justify-content:center;flex-wrap:wrap;text-align:left}
+.in{flex-direction:column}.card.wide{max-width:760px;width:100%}.card{background:#fff;border:3px solid var(--line);border-radius:28px;padding:22px 28px;box-shadow:0 8px 0 rgba(120,90,190,.2);max-width:480px}
+.card h2{font-size:34px;margin:0 0 12px}
+.card p{font-size:19px;line-height:1.5;margin:0 0 12px}
+.card ul{padding-left:0;margin:0;list-style:none}
+.card li{font-size:18px;line-height:1.5;margin:8px 0}
+.card li b{display:inline-block;color:#3b2f63;background:#ffe27a;border-radius:12px;padding:0 8px;margin-right:6px}
+
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.chip{font:inherit;font-size:17px;font-weight:bold;border:0;border-radius:999px;padding:8px 18px;background:#ece6ff;color:var(--ink);cursor:pointer;box-shadow:0 4px 0 rgba(0,0,0,.15)}
+.chip.on{background:#8a5cf6;color:#fff}
+.out{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:14px}
+.out div{background:#e6f9ee;border-radius:18px;padding:12px 14px}.out div.bad{background:#ffe3e3}
+.out b{display:block;font-size:26px}.out span{font-size:15px;opacity:.8}
+.tw{overflow-x:auto}table{width:100%;min-width:640px;border-collapse:separate;border-spacing:0 6px;font-size:17px}
+th small{font-weight:normal;font-size:12px;opacity:.75}th{font-size:18px;text-align:left;padding:6px 10px}td{padding:10px;background:#f8f4ff;vertical-align:top}
+td:first-child{font-weight:bold;border-radius:14px 0 0 14px}td:last-child{border-radius:0 14px 14px 0}
+td.y{background:#e6f9ee}td.n{background:#ffe3e3}.a-dummy{}td.a{background:#fff1d6}.rx{font-size:34px;line-height:1}.qt{display:block;font-weight:bold;margin:4px 0}.bar{height:10px;border-radius:6px;background:rgba(0,0,0,.12);margin:8px 0 2px;overflow:hidden}.bar i{display:block;height:100%;border-radius:6px}.bar.g i{background:#2dbd6e}.bar.r i{background:#e5484d}td small{display:block;font-size:13px;opacity:.8}.fine{font-size:15px!important;opacity:.7;margin-top:10px!important}
+@media(prefers-color-scheme:dark){td.a{background:#5a4a2a}.card{background:#2b2452}.pill{color:#fff}td{background:#352d63}td.y{background:#1f4b3a}td.n{background:#5a2b3a}.out div{background:#1f4b3a}.out div.bad{background:#5a2b3a}.chip{background:#3d3470}}
+@media(prefers-color-scheme:dark){:root{--ink:#efeaff;--line:#5a4b93}body{background:linear-gradient(180deg,#1b2a4a,#2a2147 60%,#3a2340)}.card,</style></head><body>
+<div class="hero">
+  <div class="rb">🌈</div>
+  <h1 class="logo">Kid Zone</h1>
+  <p class="ver">For macOS 10.13 or newer (Intel and Apple Silicon)<br>Parent mode for home, Teacher mode for school</p>
+  <div class="btns">
+    <a class="pill g" href="https://github.com/safwaaniscooler123-netizen/kid-launcher/releases/latest">⬇️ Download kid.sh</a>
+    <a class="pill g" href="https://github.com/safwaaniscooler123-netizen/kid-launcher#install">📖 Install guide</a>
+    <a class="pill b" href="https://github.com/safwaaniscooler123-netizen/kid-launcher/releases/latest">🍎 Download teacher.html</a>
+    <a class="pill b" href="https://github.com/safwaaniscooler123-netizen/kid-launcher#teacher-dashboard">📖 Guide (Teacher Dashboard)</a>
+  </div>
+  <a href="https://github.com/safwaaniscooler123-netizen/kid-launcher" aria-label="GitHub"><svg class="gh" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a>
+</div>
+<div class="sec"><div class="in">
+  <div class="card wide"><h2>⏰ Days: Kid Zone vs no Kid Zone</h2>
+    <p>Meet three kids. <b>Malia</b> uses Kid Zone only, <b>Sofia</b> has only Apple Screen Time, and <b>Ava</b> has no screen time control. Pick the daily limit and watch how each one does, from 1 day up to 10 years.</p>
+    <div class="chips" id="lim"></div>
+    <div class="tw"><table id="res"></table></div>
+    <p class="fine">Without Kid Zone the most is a full 24 hours a day, so there is no real cap. These are examples of what a normal kid might say and do, not real data. With Kid Zone the Mac shuts down at the limit, and bedtime keeps it off until 7 AM. Apple Screen Time also has limits, downtime and an adult-site filter, but a kid can ask for more time and it has no learning games or teacher dashboard.</p></div>
+
+  <div class="card wide"><h2>⚖️ Kid Zone vs no Kid Zone</h2>
+    <div class="tw"><table><thead><tr><th></th><th>🌈 Malia<br><small>Kid Zone</small></th><th>🍏 Sofia<br><small>Apple only</small></th><th>😬 Ava<br><small>No control</small></th></tr></thead><tbody>
+    <tr><td>Websites</td><td class="y">Only the allow list. Everything else is blocked.</td><td class="a">A filter or approved list you manage</td><td class="n">The whole internet</td></tr>
+    <tr><td>NSFW and grown-up stuff</td><td class="y">Blocked</td><td class="a">Limited by the filter, not perfect</td><td class="n">One click away</td></tr>
+    <tr><td>Search</td><td class="y">Strict safe search (none for ages 3 to 7)</td><td class="a">Normal search</td><td class="n">Anything goes</td></tr>
+    <tr><td>Screen time</td><td class="y">Daily limit, then it shuts down</td><td class="a">Limits and downtime. A kid can ask for more</td><td class="n">No limit</td></tr>
+    <tr><td>Bedtime</td><td class="y">Locks until 7 AM</td><td class="a">Downtime</td><td class="n">Up all night</td></tr>
+    <tr><td>Apps</td><td class="y">80+ learning apps and 46 games</td><td class="a">Any app. You pick which to limit</td><td class="n">Any app or game</td></tr>
+    <tr><td>Leaving the app</td><td class="y">Needs the parent password</td><td class="a">Nothing to leave</td><td class="n">Cmd+Q, Dock, anything</td></tr>
+    <tr><td>Screenshots and Terminal</td><td class="y">Blocked</td><td class="a">Allowed</td><td class="n">Allowed</td></tr>
+    <tr><td>Age rules</td><td class="y">Fewer sites and apps for younger kids</td><td class="a">Content ratings</td><td class="n">Same for everyone</td></tr>
+    <tr><td>Teachers</td><td class="y">See and control laptops from the dashboard</td><td class="a">No dashboard</td><td class="n">No control</td></tr>
+    </tbody></table></div>
+    <p class="fine">No tool is perfect: a grown-up with the password, or a kid who boots into Safe Mode, can get out. The guide explains how to close the gaps.</p></div>
+
+  <div class="card wide"><h2>Kid Zone is...</h2>
+    <p>A locked-down, kid-friendly launcher for macOS, shipped as one script. It keeps kids inside a safe browser and a set of learning apps. Only a parent or teacher password lets anyone leave.</p>
+    <ul><li><b>80+</b>apps and 46 learning games</li><li><b>Safe</b>browser with a strict allow list</li><li><b>Time</b>limits, bedtime and age rules</li><li><b>Class</b>dashboard to see and control laptops</li></ul></div>
+</div></div>
+<script>
+(function(){
+  var ROWS=[[1,'1 day'],[3,'3 days'],[5,'5 days'],[7,'7 days'],[14,'14 days'],[30,'30 days'],[60,'60 days'],[90,'90 days'],[180,'6 months'],[365,'1 year'],[730,'2 years'],[1095,'3 years'],[1825,'5 years'],[2555,'7 years'],[3650,'10 years']],
+L=[[30,'30 min'],[60,'1 hour'],[120,'2 hours'],[180,'3 hours']],l=60;
+var LT={30:'30 minutes',60:'1 hour',120:'2 hours',180:'3 hours'};
+var EM=[['😄','🤩','😎','🥳','🤓','😊'],['😬','🙏','😅','🤨','😏','😮'],['🙄','😴','😳','😵','😤','😞']];
+var PRE=[['Short sessions, so the kid picks the best game first. ','One focused hour a day. ','Two hours with room for games, books and music. ','Three full hours, still shut off at bedtime. '],
+ ['A short limit: the kid taps "Ask for more time" right away. ','The hour runs out fast and the kid asks for more. ','Two hours, then the lock screen and a request. ','Three hours, which is easy to stretch with requests. '],
+ ['Even a short plan has nothing to hold it: ','The plan was one hour, but nothing enforces it: ','The plan was two hours, but nothing enforces it: ','Three hours was the hope, but nothing enforces it: ']];
+var Q={1:['"I got my first star in {t}!"','"Just one more video…"','"Can I get more than {t}?"'],
+3:['"Mom, I ran a whole cupcake shop!"','"I\'m so tired."','"The timer ran out again."'],
+5:['"I read a chapter before bed!"','"Um… I saw something weird."','"That filter blocked my homework site!"'],
+7:['"Look at my pixel art!"','"I\'ll do homework later."','"Why did I get a report?"'],
+14:['"I can spell the hard words now!"','"Why do I have to stop?"','"I found the setting to change it."'],
+30:['"Today is my birthday, confetti!"','"I can\'t sleep."','"I\'ll ask again later."'],
+60:['"My shop is a Factory!"','"I can\'t stop."','"There\'s a site the filter missed."'],
+90:['"Three months of good habits!"','"I don\'t want to talk about it."','"Mom, approve my request please."'],
+180:['"I taught my friend Sign Shop."','"It\'s just what I do all day."','"Just five more minutes."'],
+365:['"A whole year and I still like it."','"I\'m bored when I\'m offline."','"I have my own tricks now."'],
+730:['"Can I write a story in Writer?"','"I don\'t have any hobbies."','"These limits are so basic."'],
+1095:['"I read before bed, no reminders."','"Leave me alone."','"I don\'t need your limits."'],
+1825:['"Middle school, I\'m ready."','"I\'ve seen things I can\'t unsee."','"The rules don\'t teach me anything."'],
+2555:['"I manage my own {t} now."','"You never trusted me anyway."','"Stop approving, I\'ll do it myself."'],
+3650:['"I\'m grateful for those {t} days."','"Where did my childhood go?"','"It was a lot of back and forth."']};
+var S={
+1:['Plays a math game, earns a star, and the Mac says goodnight on time.','Watches until nobody notices the clock. One video leads to a random site.','Hits the limit and taps "Ask for more time". Easy to get, so the limit bends.'],
+3:['Serves customers in Cupcake Shop, spells words in Sign Shop and keeps a 3 day streak.','Late nights, autoplay rabbit holes and a grumpy morning.','Time is capped, but the apps are the same games and videos, with nothing to learn from.'],
+5:['Logs books in Book Log, races in Typing Race and unlocks the daily games with 10 stars.','Lands on grown-up content by accident and does not tell anyone.','Downtime works and the adult-site filter catches a lot, but not everything.'],
+7:['A full week of Piano, Pixel Art and Kindness Cards. A parent can see it all in the activity log.','Homework gets pushed aside and the browsing keeps getting wilder.','A parent gets weekly reports, but the kid has no goals or rewards to aim for.'],
+14:['Moves from Easy to Hard words, and the shop grows from a Cart to a Bakery.','With no limits, every rule feels like a fight.','The kid finds where the settings are and starts looking for loopholes.'],
+30:['Confetti and bonus stars on the big day, a Thankful Journal full of pages and calm Breathing Buddy breaks.','Sleep habits slip and the feed knows what keeps them scrolling.','The routine is mostly steady, but screen time goes to whatever apps are open.'],
+60:['Reaches top ranks in Cupcake Shop and Sign Shop, types faster, and does teacher lessons without leaving the safe space.','More time online means more chances for adult content to find them.','Limits are in place, yet the kid can still roam sites the filter missed.'],
+90:['Fractions, spelling and typing all improved. The parent trusts the Mac and the kid feels proud.','Months of unfiltered content are much harder to undo.','The parent keeps adjusting limits and approving requests. It works, but it takes work.'],
+180:['Half a year of daily stars. Sign Shop spelling is easy now and the kid teaches a friend.','The scroll habit is set. Bedtime, school mornings and talks all get harder.','Fewer fights than with no limits, but the kid keeps asking for five more minutes.'],
+365:['A whole year of learning games, books and good bedtimes. Reading and math feel normal, not like chores.','A year of unfiltered feeds. The habits run deep and the parent worries.','A steady routine, as long as the parent keeps watching the settings.'],
+730:['Two years in, the kid moves from games to Writer and Pixel Art projects.','Two years of "just one more". Real hobbies get squeezed out.','The kid is better at working around the rules and needs new ones.'],
+1095:['Three years of habits. The kid asks to read before bed.','Three years of tuning out the family. Talks turn into arguments.','The limits still work, but the kid has outgrown the basic controls.'],
+1825:['Five years: a reader, a typist and a builder who is ready for middle school.','Five years without guardrails. It is hard to unlearn what they have seen.','Time limits help, but safe content and learning are still left to chance.'],
+2555:['Seven years: the good habits are the kid\'s own now, and the password is for emergencies.','Seven years of an unchecked internet. Trust has been tested many times.','The parent is still managing settings, and the kid is a teen who argues back.'],
+3650:['Ten years: a kid who grew up with safe screens, strong reading and math, and healthy sleep.','Ten years of the open web. A whole childhood shaped by feeds and strangers.','A decade of reminders and approvals. Better than nothing, but a lot of upkeep.']
+};
+function f(min){var h=Math.floor(min/60),m=min%60;return (h?h.toLocaleString('en-US')+' h':'')+(h&&m?' ':'')+(m?m+' min':'')}
+  function draw(){
+    var el=document.getElementById('lim');
+    el.innerHTML=L.map(function(x){return '<button type="button" class="chip'+(l===x[0]?' on':'')+'" data-v="'+x[0]+'">'+x[1]+' a day</button>'}).join('');
+    el.querySelectorAll('button').forEach(function(b){b.onclick=function(){l=+b.dataset.v;draw()}});
+    document.getElementById('res').innerHTML='<thead><tr><th>Time</th><th>🌈 Malia<br><small>Kid Zone only</small></th><th>🍏 Sofia<br><small>Apple Screen Time only</small></th><th>😬 Ava<br><small>No screen time control</small></th></tr></thead><tbody>'+
+      ROWS.map(function(r,i){var d=r[0],x=S[d],t=LT[l],li=L.findIndex(function(z){return z[0]===l});
+        function rx(c){var nm=['Malia','Sofia','Ava'][c];return '<div class="rx">'+EM[c][(i+li*2+c)%6]+'</div><i class="qt">'+nm+': '+Q[d][[0,2,1][c]].replace('{t}',t)+'</i>'+(PRE[c][li]+x[[0,2,1][c]]).replace(/\bThe kid\b/g,nm).replace(/\bthe kid\b/g,nm)}
+        return '<tr><td>'+r[1]+'</td>'+
+        '<td class="y">'+rx(0)+'<small>⏱ Up to '+f(d*l)+', bedtimes kept</small></td>'+
+        '<td class="a">'+rx(1)+'<small>⏱ Up to '+f(d*l)+' (kid can ask for more)</small></td>'+
+        '<td class="n">'+rx(2)+'<small>⏱ Up to '+f(d*1440)+', no bedtime</small></td></tr>'}).join('')+'</tbody>';
+  }
+  draw();
+})();
+</script>
+</body></html>
